@@ -1,0 +1,143 @@
+<title>Copione Reel Rabbia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital@0;1&family=Nunito:wght@600;800;900&display=swap">
+<style>
+/* A script board: one card per scene, voice first; WeSelf colours */
+:root{--bg:#F1EEF7;--panel:#FFFFFF;--fg:#1E2B5C;--muted:#5A6488;--line:#DCD8E8;--accent:#4A5BE8;--teal:#0F6F6F;--warn:#A64A30;--soft:#DDE0FB;
+--ui:"Nunito",system-ui,sans-serif;--read:"Literata",Georgia,serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12162B;--panel:#1B2140;--fg:#E8EAF6;--muted:#AAB3DD;--line:#2E3660;--accent:#8B93E8;--teal:#5BC8BC;--warn:#F5B49C;--soft:#2A3268;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12162B;--panel:#1B2140;--fg:#E8EAF6;--muted:#AAB3DD;--line:#2E3660;--accent:#8B93E8;--teal:#5BC8BC;--warn:#F5B49C;--soft:#2A3268;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--ui)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar .in,.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:860px;margin:0 auto}
+.bar .in{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding-block:14px}
+.bar h1{font-size:20px;font-weight:900;margin:0}
+.bar p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.status{font-size:14px;font-weight:800;color:var(--muted)}.status.dirty{color:var(--warn)}.status.saved{color:var(--teal)}
+button{font:inherit;font-weight:900;font-size:15px;border-radius:999px;padding:10px 18px;border:2px solid var(--accent);cursor:pointer}
+button.primary{background:var(--accent);color:var(--panel)}button.ghost{background:transparent;color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.wrap{padding-block:24px 56px;display:flex;flex-direction:column;gap:18px}
+.intro{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-size:15px;line-height:1.55;color:var(--muted)}
+.intro b{color:var(--fg)}
+.scene{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.scene header{display:flex;gap:14px;align-items:center}
+.num{font-weight:900;font-size:15px;color:var(--accent);background:var(--soft);border-radius:10px;padding:6px 9px;font-variant-numeric:tabular-nums}
+.scene h2{font-size:19px;font-weight:900;margin:0}
+.time{font-size:13px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.lab{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.voice{font-family:var(--read);font-size:20px;line-height:1.5;margin:0}
+.vis{font-size:15px;line-height:1.5;margin:0;color:var(--muted)}
+[data-e]{border-radius:8px;padding:4px 6px;margin-inline:-6px;cursor:text;transition:box-shadow .15s}
+[data-e]:hover{box-shadow:0 0 0 2px var(--line)}
+[data-e]:focus{outline:none;box-shadow:0 0 0 3px var(--accent)}
+[data-e].changed{box-shadow:0 0 0 2px var(--warn)}
+@media (prefers-reduced-motion: reduce){[data-e]{transition:none}}
+</style>
+<div class="bar"><div class="in">
+  <div><h1>Copione Reel · Sfogarsi o calmarsi?</h1><p>Clicca su un testo e riscrivilo, poi premi «Salva modifiche».</p></div>
+  <div class="actions"><span class="status" id="status">Nessuna modifica</span>
+  <button class="ghost" id="undo" type="button" disabled>Annulla le modifiche non salvate</button>
+  <button class="primary" id="save" type="button" disabled>Salva modifiche</button></div>
+</div></div>
+<div class="wrap">
+<div class="intro"><b>Fonte:</b> Kjærvik e Bushman, «A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?», <i>Clinical Psychology Review</i>, 2024 (154 lavori, 184 studi, 10.189 persone; articolo libero). <b>Durata stimata:</b> circa 99 secondi, voce del fondatore. Nessuna parola inglese nel video. I numeri sono spiegati nella guida e nel primo commento.</div>
+<article class="scene">
+  <header><span class="num">01</span><div><h2 data-e="n1">Gancio</h2><span class="time" data-e="t1">0–8 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v1">Quando la rabbia sale, c'è chi prende a pugni un cuscino o va a correre per sfogarsi. Ma funziona davvero?</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s1">Una pentola sul fuoco: il coperchio sobbalza, esce vapore. Accanto, un cuscino che si deforma sotto colpi invisibili.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">02</span><div><h2 data-e="n2">La ricerca</h2><span class="time" data-e="t2">8–18 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v2">Una ricerca del 2024 ha messo insieme 154 lavori, con più di 10.000 persone, e ha confrontato due strade: alzare l'energia per sfogarsi, oppure abbassarla.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s2">Un bivio: a sinistra una freccia che sale con una fiamma (sacco da boxe, scarpe da corsa, megafono); a destra una freccia che scende con una piuma (respiro, foglia, tappetino da yoga). Scritta «154 lavori · 10.189 persone».</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">03</span><div><h2 data-e="n3">Sfogarsi</h2><span class="time" data-e="t3">18–30 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v3">Colpire un sacco, urlare o correre, in media, non ha ridotto la rabbia. La corsa, anzi, l'ha fatta salire.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s3">La pentola continua a bollire mentre il sacco da boxe oscilla; il termometro della rabbia resta in alto. Con la corsa la lancetta sale ancora.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">04</span><div><h2 data-e="n4">Calmarsi</h2><span class="time" data-e="t4">30–41 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v4">Invece respirare lentamente, rilassare i muscoli, la meditazione e lo yoga hanno ridotto sia la rabbia sia l'aggressività.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s4">Una mano abbassa la manopola del gas: la fiamma si riduce, il vapore si calma, il termometro scende. Icone: respiro, muscoli rilassati, meditazione, yoga.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">05</span><div><h2 data-e="n5">Quanto</h2><span class="time" data-e="t5">41–49 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v5">In media, chi le ha praticate è risultato più calmo del 74% di chi non le aveva fatte.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s5">Una fila di 20 termometri: la persona media del gruppo «calma» è più fresca di 15 su 20, segnati in teal.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">06</span><div><h2 data-e="n6">Perché</h2><span class="time" data-e="t6">49–60 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v6">Secondo gli autori, la rabbia è fatta anche di corpo: battito, muscoli tesi, respiro corto. Sfogarsi non abbassa la fiamma. Calmare il corpo, sì.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s6">Silhouette stilizzata di un cuore che batte veloce e rallenta, un'onda del respiro che si allunga, il fuoco della pentola che si abbassa.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">07</span><div><h2 data-e="n7">E lo sport?</h2><span class="time" data-e="t7">60–72 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v7">E lo sport? Fa bene alla salute, ma per la rabbia non è risultato efficace. Con un'eccezione: i giochi con la palla, forse perché si gioca e ci si diverte.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s7">Scarpe da corsa con un punto interrogativo; poi un pallone che rimbalza con una faccina sorridente.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">08</span><div><h2 data-e="n8">Il mio punto di vista</h2><span class="time" data-e="t8">72–90 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v8">Secondo me il trucco è avere il gesto pronto prima che serva: tre respiri lenti, sempre gli stessi. Quando arriva la rabbia, non c'è tempo per inventarsi qualcosa.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s8">Schermo lilla «Il mio punto di vista» (un'opinione personale, non un risultato dello studio), come nel Reel «Sono emozionato». Nessun sottotitolo.</p></div>
+</article>
+<article class="scene">
+  <header><span class="num">09</span><div><h2 data-e="n9">Finale</h2><span class="time" data-e="t9">90–99 s</span></div></header>
+  <div class="fld"><span class="lab">Voce e sottotitoli</span><p class="voice" data-e="v9">Prova adesso: inspira lentamente, poi espira ancora più piano. Tre volte. Il link è in bio.</p></div>
+  <div class="fld"><span class="lab">Che cosa si vede</span><p class="vis" data-e="s9">Animazione in alto (un cerchio che si gonfia e si sgonfia come un respiro), poi la frase, la riga WeSelf e il pulsante. Nessun sottotitolo.</p></div>
+</article>
+<div class="intro"><b>Note:</b> «Mito o realtà?» e i limiti vanno in didascalia, come nel Reel delle emozioni (i limiti: possibile effetto gonfiato dagli studi mancanti, 60% dopo la correzione; molti risultati riferiti dalle persone stesse; studi diversi tra loro; due grandi studi su corsi online con effetto molto piccolo). Gli esempi (camminare, «se torno stanco…») sono nostri. <b>Il perché</b> resta solo nel tuo punto di vista, senza numeri (la ricerca di Wang non lo ha misurato). In didascalia, tra i limiti, si può aggiungere che il metodo non funziona sempre: in una gara di bici di 40 secondi ha reso lo sforzo più facile ma non ha fatto vincere di più (Riddell et al., 2024, citato nel primo commento).</div>
+</div>
+<script type="application/json" id="state">{}</script>
+<script>
+(function(){
+  var PRISTINE = document.body.innerHTML;
+  var saved = {};
+  try { saved = JSON.parse(document.getElementById('state').textContent || '{}'); } catch (e) { saved = {}; }
+  var els = Array.prototype.slice.call(document.querySelectorAll('[data-e]'));
+  var original = {};
+  els.forEach(function(el){
+    original[el.dataset.e] = el.innerHTML;
+    if (saved[el.dataset.e] != null) el.innerHTML = saved[el.dataset.e];
+    el.setAttribute('contenteditable', 'true'); el.setAttribute('lang', 'it'); el.setAttribute('spellcheck', 'true');
+  });
+  var base = {}; els.forEach(function(el){ base[el.dataset.e] = el.innerHTML; });
+  var st = document.getElementById('status'), saveBtn = document.getElementById('save'), undoBtn = document.getElementById('undo');
+  function refresh(msg, cls){
+    els.forEach(function(el){ el.classList.toggle('changed', el.innerHTML !== original[el.dataset.e]); });
+    var n = els.filter(function(el){ return el.innerHTML !== base[el.dataset.e]; }).length;
+    saveBtn.disabled = n === 0; undoBtn.disabled = n === 0;
+    st.className = 'status' + (cls ? ' ' + cls : (n ? ' dirty' : ''));
+    st.textContent = msg || (n ? (n === 1 ? '1 testo modificato, da salvare' : n + ' testi modificati, da salvare') : 'Nessuna modifica da salvare');
+  }
+  document.addEventListener('input', function(e){ if (e.target.closest && e.target.closest('[data-e]')) refresh(); });
+  document.addEventListener('paste', function(e){
+    if (!(e.target.closest && e.target.closest('[data-e]'))) return;
+    e.preventDefault(); document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text/plain'));
+  });
+  undoBtn.addEventListener('click', function(){ els.forEach(function(el){ el.innerHTML = base[el.dataset.e]; }); refresh(); });
+  var artifact = null;
+  if (window.claude && window.claude.use) window.claude.use('artifact').then(function(a){ artifact = a; });
+  saveBtn.addEventListener('click', function(){
+    if (!artifact) { refresh('Salvataggio non disponibile in questa vista: apri la pagina su claude.ai', 'dirty'); return; }
+    var next = {};
+    els.forEach(function(el){ if (el.innerHTML !== original[el.dataset.e]) next[el.dataset.e] = el.innerHTML; });
+    var json = JSON.stringify(next).replace(/</g, '\\u003c');
+    var body = PRISTINE.replace(/(<script type="application\/json" id="state">)[\s\S]*?(<\/script>)/, function(m, a, b){ return a + json + b; });
+    var reset = (document.head.querySelector('style') || {}).textContent || '';
+    var html = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + reset + '</style></head><body>' + body + '</body></html>';
+    saveBtn.disabled = true; refresh('Salvataggio…');
+    artifact.publish(html).then(function(){ refresh('Salvato', 'saved'); }).catch(function(err){
+      var c = err && err.code;
+      if (c === 'conflict') refresh('Qualcun altro ha salvato nel frattempo: la pagina si ricarica', 'dirty');
+      else if (c === 'not_granted' || c === 'not_writer') refresh('Non hai il permesso di salvare questa pagina', 'dirty');
+      else refresh('Salvataggio non riuscito: riprova tra poco', 'dirty');
+    });
+  });
+  refresh();
+})();
+</script>
