@@ -1,0 +1,201 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><style>
+@font-face{font-family:Nunito;font-weight:600;src:url(../../fonts/nunito-latin-600-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(../../fonts/nunito-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:900;src:url(../../fonts/nunito-latin-900-normal.woff2)}
+@font-face{font-family:Literata;font-style:italic;font-weight:400;src:url(../../fonts/literata-latin-400-italic.woff2)}
+:root{--surface:#FBF8F5;--ink:#1E2B5C;--muted:#5A6488;--teal:#1E9E9E;--teal-text:#0F6F6F;--teal-soft:#A8E6DD;--peri:#4A5BE8;--peri-soft:#DDE0FB;--coral:#F09B7C;--coral-text:#A64A30;--coral-soft:#FBE3D8;--sunk:#F3EEE8;--sun:#FFD23F}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--surface);font-family:Nunito,sans-serif;color:var(--ink)}
+.sc{position:absolute;inset:0;opacity:0;background:var(--surface);overflow:hidden}
+.kick{position:absolute;left:72px;top:250px;font-weight:800;font-size:30px;letter-spacing:.18em;text-transform:uppercase;color:var(--peri)}
+.brand{position:absolute;left:72px;top:246px;display:flex;align-items:center;gap:12px;font-weight:900;font-size:34px}
+.brand img{width:46px;height:46px}.we{color:var(--peri)}.self{color:var(--teal)}
+.h{position:absolute;left:72px;right:72px;font-weight:900;letter-spacing:-.02em;line-height:1.08}
+.cap{position:absolute;left:72px;right:72px;top:1215px;font-weight:800;font-size:44px;line-height:1.3;background:#fff;border-radius:28px;padding:28px 34px;box-shadow:0 10px 30px rgba(30,43,92,.08);z-index:40;opacity:0}
+.src{position:absolute;left:72px;top:1452px;font-family:Literata,serif;font-style:italic;font-size:28px;color:var(--muted);z-index:41}
+.tile{position:absolute;width:400px;height:280px;border-radius:40px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;font-weight:900;font-size:48px;box-shadow:0 12px 30px rgba(30,43,92,.08)}
+.tile small{font-weight:800;font-size:28px;letter-spacing:.14em;opacity:.7}
+.t1{background:var(--peri-soft);color:var(--peri)}.t2{background:var(--teal-soft);color:var(--teal-text)}.t3{background:var(--coral-soft);color:var(--coral-text)}.t4{background:#FFF1BF;color:#7A5A00}
+.mini{position:absolute;top:330px;width:212px;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:28px;opacity:.35}
+.mini.on{opacity:1;box-shadow:0 0 0 6px var(--ink)}
+.lab{position:absolute;font-weight:900;font-size:34px;text-align:center;transform:translateX(-50%);white-space:nowrap}
+.pill{position:absolute;font-weight:800;font-size:34px;padding:16px 28px;border-radius:999px;white-space:nowrap}
+.cta{background:var(--peri);color:#fff}
+.btn{display:inline-block;background:#fff;color:var(--ink);font-weight:900;font-size:44px;padding:30px 54px;border-radius:999px}
+#prog{position:absolute;left:72px;right:72px;top:214px;height:8px;border-radius:4px;background:rgba(30,43,92,.08);z-index:42}
+#progi{height:100%;width:0;border-radius:4px;background:var(--peri)}
+svg{position:absolute;left:0;top:0;overflow:visible}
+.hl{color:#D9592A}.ctahl{color:#FFB48C}
+.leg{position:absolute;left:72px;font-weight:800;font-size:34px;display:flex;align-items:center;gap:16px}.leg i{display:inline-block;width:30px;height:30px;border-radius:50%}
+</style></head><body>
+<div id="prog"><div id="progi"></div></div>
+<div class="cap" id="gcap"></div>
+<div class="src" id="gsrc">Kjærvik &amp; Bushman, 2024 · Clinical Psychology Review</div>
+
+<!-- 1 hook: a pot boiling over -->
+<section class="sc" id="hook"><div class="brand"><img src="weself-mark.png"><span><span class="we">We</span><span class="self">Self</span></span></div>
+  <div class="h" id="hh" style="top:340px;font-size:100px">Sfogarsi<br>o <span class="hl">calmarsi?</span></div>
+  <svg width="1080" height="1920">
+    <g id="steam" fill="#E4DED7"></g>
+    <rect x="300" y="1110" width="480" height="26" rx="13" fill="#1E2B5C"/>
+    <g id="hfl"></g>
+    <path d="M330 840 L750 840 L730 1060 C728 1080 712 1090 690 1090 L390 1090 C368 1090 352 1080 350 1060 Z" fill="#4A5BE8"/>
+    <rect x="270" y="870" width="70" height="26" rx="13" fill="#1E2B5C"/><rect x="740" y="870" width="70" height="26" rx="13" fill="#1E2B5C"/>
+    <g id="lid"><path d="M320 840 C 360 790 720 790 760 840 Z" fill="#7C89F0"/><rect x="515" y="770" width="50" height="30" rx="12" fill="#1E2B5C"/></g>
+  </svg>
+</section>
+
+<!-- 2 ricerca: two roads -->
+<section class="sc" id="ricerca"><p class="kick">La ricerca</p>
+  <div class="h" id="rn" style="top:320px;font-size:140px;color:var(--teal-text)">154 <span style="font-size:54px;color:var(--ink)">lavori</span></div>
+  <div class="h" id="rp" style="top:490px;font-size:46px;font-weight:800;color:var(--muted)">10.189 persone in tutto</div>
+  <svg width="1080" height="1920">
+    <path id="fk" d="M540 1170 L540 1050 C540 980 270 990 270 900 M540 1050 C540 980 810 990 810 900" stroke="#C9BFB4" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <g id="rl" transform="translate(270 780)"><circle r="115" fill="#FBE3D8"/><g id="rlf"></g><path d="M70 30 L70 -50 M45 -25 L70 -50 L95 -25" stroke="#A64A30" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="rr" transform="translate(810 780)"><circle r="115" fill="#A8E6DD"/><g transform="translate(-15 0) rotate(-35)"><path d="M0 -75 C 40 -40 40 40 0 75 C -40 40 -40 -40 0 -75Z" fill="#fff"/><line x1="0" y1="-60" x2="0" y2="90" stroke="#0F6F6F" stroke-width="6" stroke-linecap="round"/></g><path d="M70 -50 L70 30 M45 5 L70 30 L95 5" stroke="#0F6F6F" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </svg>
+  <div class="lab" id="rlt" style="left:270px;top:590px;color:var(--coral-text)">alzare l'energia</div>
+  <div class="lab" id="rrt" style="left:810px;top:590px;color:var(--teal-text)">abbassarla</div>
+</section>
+
+<!-- 3 sfogo: punching bag + thermometer stays high -->
+<section class="sc" id="sfogo"><p class="kick">Sfogarsi</p>
+  <svg width="1080" height="1920">
+    <rect x="180" y="330" width="300" height="20" rx="10" fill="#1E2B5C"/>
+    <g id="bag"><line x1="330" y1="350" x2="330" y2="470" stroke="#1E2B5C" stroke-width="8"/><rect x="230" y="470" width="200" height="420" rx="70" fill="#4A5BE8"/><rect x="230" y="540" width="200" height="22" fill="#3A49C8"/><rect x="230" y="800" width="200" height="22" fill="#3A49C8"/></g>
+    <g id="pow" stroke="#D9592A" stroke-width="10" stroke-linecap="round"><line x1="130" y1="620" x2="70" y2="580"/><line x1="125" y1="680" x2="50" y2="680"/><line x1="130" y1="740" x2="70" y2="780"/></g>
+    <g id="th1"></g>
+    <g id="shoe1" transform="translate(560 1020) scale(.55)"></g>
+    <path id="up1" d="M680 980 L680 900 M655 925 L680 900 L705 925" stroke="#D9592A" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="lab" id="lr1" style="left:840px;top:340px;color:var(--coral-text)">rabbia</div>
+</section>
+
+<!-- 4 calma: turning the gas down -->
+<section class="sc" id="calma"><p class="kick">Calmarsi</p>
+  <div class="pill" id="c1" style="left:72px;top:330px;background:var(--teal-soft);color:var(--teal-text)">respiro lento</div>
+  <div class="pill" id="c2" style="left:370px;top:330px;background:var(--peri-soft);color:var(--peri)">muscoli rilassati</div>
+  <div class="pill" id="c3" style="left:72px;top:430px;background:var(--peri-soft);color:var(--peri)">meditazione</div>
+  <div class="pill" id="c4" style="left:340px;top:430px;background:var(--teal-soft);color:var(--teal-text)">yoga</div>
+  <svg width="1080" height="1920">
+    <g id="steam2" fill="#E4DED7"></g>
+    <rect x="200" y="1000" width="440" height="24" rx="12" fill="#1E2B5C"/>
+    <g id="cfl"></g>
+    <path d="M230 760 L610 760 L592 950 C590 968 576 978 556 978 L284 978 C264 978 250 968 248 950 Z" fill="#4A5BE8"/>
+    <path d="M222 760 C 260 715 580 715 618 760 Z" fill="#7C89F0"/><rect x="398" y="698" width="44" height="26" rx="11" fill="#1E2B5C"/>
+    <g transform="translate(420 1100)"><circle r="56" fill="#F3EEE8" stroke="#1E2B5C" stroke-width="8"/><g id="knob"><rect x="-10" y="-46" width="20" height="60" rx="10" fill="#1E2B5C"/></g></g>
+    <g id="th2"></g>
+  </svg>
+  <div class="lab" id="lr2" style="left:860px;top:520px;color:var(--coral-text)">rabbia</div>
+</section>
+
+<!-- 5 quanto: three pairs -->
+<section class="sc" id="quanto"><p class="kick">Quanto ha aiutato</p>
+  <div class="leg" id="g1" style="top:330px"><i style="background:#1E9E9E"></i>chi ha svolto un'attività rilassante</div>
+  <div class="leg" id="g2" style="top:390px"><i style="background:#B9B3C9"></i>chi non l'ha fatto</div>
+  <svg width="1080" height="1920"><g id="pairs"></g></svg>
+  <div class="h" id="qd" style="top:1060px;font-size:64px;text-align:center">più calmo <span class="hl">il doppio delle volte</span></div>
+</section>
+
+<!-- 6 perche: the body side of anger -->
+<section class="sc" id="perche"><p class="kick">Perché</p>
+  <svg width="1080" height="1920">
+    <g id="heart" transform="translate(220 560)"><path d="M0 70 C -120 -10 -90 -110 -30 -100 C -10 -97 0 -80 0 -65 C 0 -80 10 -97 30 -100 C 90 -110 120 -10 0 70Z" fill="#F09B7C"/></g>
+    <path id="coil" stroke="#4A5BE8" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="wave" stroke="#1E9E9E" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <rect x="340" y="1110" width="400" height="24" rx="12" fill="#1E2B5C"/>
+    <g id="pfl"></g>
+  </svg>
+  <div class="lab" style="left:220px;top:700px">battito</div><div class="lab" style="left:540px;top:700px">muscoli</div><div class="lab" style="left:860px;top:700px">respiro</div>
+</section>
+
+<!-- 7 sport: running shoe vs ball games -->
+<section class="sc" id="sport"><p class="kick">E lo sport?</p>
+  <svg width="1080" height="1920">
+    <g id="shoe2" transform="translate(290 820) scale(.9)"></g>
+    <text id="qm" x="290" y="640" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="150" fill="#A64A30">?</text>
+    <ellipse id="bsh" cx="800" cy="1040" rx="100" ry="18" fill="#E4DED7"/>
+    <g id="ball"><circle r="110" fill="#FFD23F"/><path d="M-110 0 C -40 30 40 30 110 0 M0 -110 C 30 -40 30 40 0 110" stroke="#E0A800" stroke-width="8" fill="none"/><circle cx="-38" cy="-30" r="12" fill="#1E2B5C"/><circle cx="38" cy="-30" r="12" fill="#1E2B5C"/><path d="M-45 20 C -20 55 20 55 45 20" stroke="#1E2B5C" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+  </svg>
+  <div class="lab" id="ls" style="left:290px;top:960px;color:var(--muted)">sport in generale</div>
+  <div class="lab" id="lb" style="left:800px;top:1090px;color:var(--teal-text)">giochi con la palla</div>
+</section>
+
+<!-- 8 opinione: same screen as the other Reels -->
+<section class="sc" id="opinione" style="background:var(--peri-soft)">
+  <div class="brand"><img src="weself-mark.png"><span><span class="we">We</span><span class="self">Self</span></span></div>
+  <div class="h" id="oph" style="top:330px;font-size:64px">Il mio punto di vista</div>
+  <div class="h" id="opn" style="top:420px;font-size:34px;font-weight:600;color:var(--muted)">Il fondatore di WeSelf · un'opinione personale, non un risultato dello studio.</div>
+  <svg style="position:absolute;left:140px;top:540px" width="800" height="600" viewBox="0 0 800 600">
+    <circle id="q1" cx="400" cy="300" r="120" fill="none" stroke="#4A5BE8" stroke-width="4"/><circle id="q2" cx="400" cy="300" r="120" fill="none" stroke="#1E9E9E" stroke-width="4"/><circle id="q3" cx="400" cy="300" r="120" fill="none" stroke="#4A5BE8" stroke-width="4"/>
+    <circle cx="400" cy="300" r="58" fill="#4A5BE8"/><text x="400" y="318" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="52" fill="#fff">3</text>
+  </svg>
+  <div class="lab" id="opl" style="left:540px;top:1150px;color:var(--peri)">tre respiri lenti, sempre gli stessi</div>
+</section>
+
+<!-- 9 fine: breathing circle, then text and button -->
+<section class="sc cta" id="fine">
+  <svg width="1080" height="1920"><circle id="br" cx="540" cy="430" r="90" fill="#DDE0FB" opacity=".9"/><text id="brt" x="540" y="444" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="40" fill="#1E2B5C">inspira</text></svg>
+  <div class="h" id="ctat" style="top:620px;font-size:62px">Prova adesso: inspira lentamente, poi espira <span class="ctahl">ancora più lentamente</span>. Tre volte.</div>
+  <div class="h" id="ctaw" style="top:930px;font-size:40px;font-weight:600;line-height:1.35;opacity:.95">Su WeSelf trovi piccoli gesti in agenda, persone con il tuo stesso obiettivo e, se serve, uno specialista.</div>
+  <div id="ctab" style="position:absolute;left:72px;top:1160px"><span class="btn">Scopri WeSelf · link in bio</span></div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-cl(x),3), back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function pop(el,u,s){const k=back((u-s)/.45);el.style.opacity=eo((u-s)/.3);el.style.transform=(el.classList.contains('lab')?'translateX(-50%) ':'')+`scale(${0.85+0.15*k})`}
+/*__T__*/
+/*__CAPS__*/
+const FL='<path d="M0 -60 C 30 -20 48 10 32 40 C 22 62 -22 62 -32 40 C -48 10 -30 -20 0 -60Z" fill="#F09B7C"/><path d="M0 -20 C 14 0 22 18 14 34 C 8 44 -8 44 -14 34 C -22 18 -14 0 0 -20Z" fill="#FFD23F"/>';
+$('rlf').innerHTML=`<g transform="translate(-20 0) scale(1.3)">${FL}</g>`;
+function flames(id,x0,n,gap,y){let s='';for(let i=0;i<n;i++)s+=`<g transform="translate(${x0+i*gap} ${y})"><g class="f">${FL}</g></g>`;$(id).innerHTML=s;return [...$(id).querySelectorAll('.f')]}
+const HF=flames('hfl',400,5,70,1090), CF=flames('cfl',300,5,60,980), PF=flames('pfl',400,5,70,1090);
+function setFl(arr,k,t){arr.forEach((f,i)=>{const w=1+0.12*Math.sin(t*9+i*1.7);f.setAttribute('transform',`scale(${0.9*w*k+0.1*k} ${(0.75+0.35*w)*k}) translate(0 ${-30})`)})}
+function steam(id,n,x0,gap){let s='';for(let i=0;i<n;i++)s+=`<circle cx="${x0+i*gap}" cy="0" r="30"/>`;$(id).innerHTML=s;return [...$(id).children]}
+const ST=steam('steam',4,420,80), ST2=steam('steam2',3,340,80);
+function setSteam(arr,t,yb,k){arr.forEach((c,i)=>{const ph=((t*0.45+i*0.27)%1);c.setAttribute('cy',yb-ph*300);c.setAttribute('cx',+c.getAttribute('cx')+Math.sin(t*3+i)*0.6);c.setAttribute('r',26+ph*40);c.setAttribute('opacity',(1-ph)*0.9*k)})}
+// thermometer: returns fill element; tube top y0, height h, bulb below
+function thermo(g,x,y0,h,w,col){const r=w*0.9;$(g).innerHTML+=`<rect x="${x-w/2}" y="${y0}" width="${w}" height="${h}" rx="${w/2}" fill="#fff" stroke="#1E2B5C" stroke-width="6"/><circle cx="${x}" cy="${y0+h+r*0.7}" r="${r}" fill="${col}" stroke="#1E2B5C" stroke-width="6"/><rect class="tf" x="${x-w/2+10}" y="${y0}" width="${w-20}" height="0" rx="${(w-20)/2}" fill="${col}"/><circle cx="${x}" cy="${y0+h+r*0.7}" r="${r-3}" fill="${col}"/>`;const f=[...$(g).querySelectorAll('.tf')].pop();return v=>{const H=(h-10)*cl(v);f.setAttribute('y',y0+h-H+4);f.setAttribute('height',H+r*0.4)}}
+const TH1=thermo('th1',840,400,600,70,'#F09B7C'), TH2=thermo('th2',860,600,380,60,'#F09B7C');
+const SHOE='<path d="M-150 40 L-150 -30 C-150 -70 -110 -80 -80 -66 L-30 -44 C0 -32 40 0 95 10 C145 20 165 34 165 62 L165 70 L-150 70Z" fill="#F09B7C"/><rect x="-158" y="62" width="330" height="30" rx="15" fill="#fff" stroke="#1E2B5C" stroke-width="6"/><path d="M-70 -50 L-40 -20 M-45 -38 L-15 -8 M-20 -25 L10 5" stroke="#fff" stroke-width="8" stroke-linecap="round"/>';
+$('shoe1').innerHTML=SHOE;$('shoe2').innerHTML=SHOE;
+// three pairs: teal (calming) vs grey (no activity); calm wins 2 of 3
+const PR=[[0.30,0.72,0],[0.38,0.66,0],[0.62,0.44,1]];const PTH=[];
+PR.forEach((p,i)=>{const cx=220+i*320;const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.id='pr'+i;$('pairs').appendChild(g);PTH.push([thermo('pr'+i,cx-55,520,340,48,'#1E9E9E'),thermo('pr'+i,cx+55,520,340,48,'#B9B3C9')]);const ck=p[2]?cx+55:cx-55;g.innerHTML+=`<path class="ck" d="M${ck-26} 980 L${ck-6} 1002 L${ck+30} 958" stroke="${p[2]?'#8A84A0':'#0F6F6F'}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>`});
+const ORDER=['hook','ricerca','sfogo','calma','quanto','perche','sport','opinione','fine'];
+const NOSRC=['hook','opinione','fine'];
+window.render=function(t){
+  ORDER.forEach((id,i)=>{const a=T[id],b=i<ORDER.length-1?T[ORDER[i+1]]:END+1;const vis=t>=a-0.3&&t<b+0.35;$(id).style.opacity=vis?(a===0?1:cl((t-(a-0.3))/0.35)):0;$(id).style.zIndex=i+1});
+  const cur=ORDER.filter(id=>t>=T[id]).pop();
+  $('progi').style.width=(cl(t/END)*100)+'%';$('prog').style.opacity=cur==='fine'?0:1;
+  $('gsrc').style.opacity=NOSRC.includes(cur)?0:1;
+  {const el=$('gcap');let on=false;for(const [a,b,h] of CAPS){if(t>=a&&t<b){if(el.dataset.k!==String(a)){el.innerHTML=h;el.dataset.k=String(a)}const k=Math.min(eo((t-a)/.3),eo((b-t)/.2));el.style.opacity=k;el.style.transform=`translateY(${(1-eo((t-a)/.3))*24}px)`;on=true}}if(!on||cur==='opinione'||cur==='fine')el.style.opacity=0;}
+  let u;
+  // 1 hook: lid rattles, steam rises, flames flicker
+  u=t-T.hook;{pop($('hh'),u,0.2);const j=Math.sin(t*38)*eo(u/1);$('lid').setAttribute('transform',`translate(0 ${-Math.abs(j)*14}) rotate(${j*3} 540 820)`);setSteam(ST,t,780,eo(u/1));setFl(HF,1,t)}
+  // 2 ricerca: numbers, then the fork and the two roads
+  u=t-T.ricerca;{pop($('rn'),u,0.2);pop($('rp'),u,0.8);const fk=$('fk'),L=fk.getTotalLength();fk.style.strokeDasharray=L;fk.style.strokeDashoffset=L*(1-eo((u-3.2)/1.4));
+    [['rl',4.4],['rr',6.2]].forEach(([id,s])=>{const k=back((u-s)/.5);$(id).setAttribute('opacity',eo((u-s)/.3));$(id).setAttribute('transform',`translate(${id==='rl'?270:810} 780) scale(${0.7+0.3*k})`)});pop($('rlt'),u,4.6);pop($('rrt'),u,6.4)}
+  // 3 sfogo: the bag swings, anger stays high, then rises with running
+  u=t-T.sfogo;{const sw=Math.sin(u*3.2)*14*eo(u/0.6);$('bag').setAttribute('transform',`rotate(${sw} 330 340)`);const hit=Math.sin(u*3.2);$('pow').setAttribute('opacity',u<5.2&&hit<-0.85?1:0);
+    const lv=0.74+0.03*Math.sin(u*5)+0.18*eo((u-5.6)/1.4);TH1(lv*eo(u/0.8));$('shoe1').setAttribute('opacity',eo((u-5.3)/.4));$('up1').setAttribute('opacity',eo((u-5.8)/.4)*(0.6+0.4*Math.sin(u*6)));pop($('lr1'),u,0.3)}
+  // 4 calma: knob turns, flames lower, steam fades, anger drops
+  u=t-T.calma;{['c1','c2','c3','c4'].forEach((id,i)=>pop($(id),u,0.8+i*0.7));const k=eo((u-1.2)/3.5);$('knob').setAttribute('transform',`rotate(${-k*100})`);setFl(CF,1-0.75*k,t);setSteam(ST2,t,700,1-k);TH2(0.8-0.5*k);pop($('lr2'),u,0.3)}
+  // 5 quanto: pairs fill, checks appear, then the headline
+  u=t-T.quanto;{pop($('g1'),u,0.2);pop($('g2'),u,0.5);PR.forEach((p,i)=>{const k=eo((u-1.0-i*0.5)/1.2);PTH[i][0](p[0]*k);PTH[i][1](p[1]*k)});[...document.querySelectorAll('.ck')].forEach((c,i)=>c.setAttribute('opacity',eo((u-3.4-i*0.6)/.3)));pop($('qd'),u,5.4)}
+  // 6 perche: heart slows, coil relaxes, breath lengthens, then the flame lowers
+  u=t-T.perche;{const calm=eo((u-6.5)/3);const hp=0.45+0.9*calm;const ph=(u%100)/hp;const beat=Math.exp(-Math.pow(((ph%1)-.1)/.07,2));$('heart').setAttribute('transform',`translate(220 560) scale(${1+0.14*beat})`);
+    let d='M540 440';const len=180+80*calm;const n=9;for(let i=1;i<=n;i++){d+=` L${540+(i%2?50:-50)} ${440+len*i/n}`}$('coil').setAttribute('d',d);
+    let w='';const fr=3.2-2*calm;for(let x=0;x<=200;x+=6){const y=540+60*Math.sin(x/200*Math.PI*fr-u*(3-1.8*calm));w+=(x?' L':'M')+(760+x)+' '+y}$('wave').setAttribute('d',w);
+    setFl(PF,1-0.7*eo((u-8.2)/2),t)}
+  // 7 sport: the shoe gets a question mark, then the ball bounces
+  u=t-T.sport;{$('shoe2').setAttribute('opacity',eo((u-0.3)/.4));$('qm').setAttribute('opacity',eo((u-2.8)/.4));$('qm').setAttribute('transform',`rotate(${Math.sin(u*3)*8} 290 600)`);pop($('ls'),u,0.6);
+    const bs=6.4;const b=Math.abs(Math.sin((u-bs)*3.4));const y=930-260*b;$('ball').setAttribute('transform',`translate(800 ${y}) rotate(${Math.sin((u-bs)*3.4)*12}) scale(${1+(b<0.15?0.08:0)} ${1-(b<0.15?0.08:0)})`);$('ball').setAttribute('opacity',eo((u-bs)/.3));$('bsh').setAttribute('opacity',eo((u-bs)/.3)*(0.5+0.5*(1-b)));pop($('lb'),u,bs+0.4)}
+  // 8 opinione
+  u=t-T.opinione;{pop($('oph'),u,0.3);pop($('opn'),u,0.9);pop($('opl'),u,4.5);['q1','q2','q3'].forEach((id,j)=>{const ph=((u+j*1.4)%4.2)/4.2;$(id).setAttribute('r',120+170*ph);$(id).setAttribute('opacity',u>0?(1-ph)*0.8:0)})}
+  // 9 fine: breathing circle (in 4 s, out 6 s), text and button
+  u=t-T.fine;{const c=((u%10)+10)%10;const k=c<4?eo(c/4):1-eo((c-4)/6);$('br').setAttribute('r',80+80*k);$('brt').textContent=c<4?'inspira':'espira';$('br').setAttribute('opacity',0.9*eo(u/.5));$('brt').setAttribute('opacity',eo(u/.5));pop($('ctat'),u,0.4);pop($('ctaw'),u,8.5);pop($('ctab'),u,13)}
+};
+render(0);
+</script></body></html>
