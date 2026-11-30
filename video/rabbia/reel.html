@@ -71,22 +71,40 @@ svg{position:absolute;left:0;top:0;overflow:visible}
   <div class="lab" id="lr1" style="left:840px;top:340px;color:var(--coral-text)">rabbia</div>
 </section>
 
-<!-- 4 calma: turning the gas down -->
+<!-- 4 calma: a person meditating, a person in a yoga pose, anger going down -->
 <section class="sc" id="calma"><p class="kick">Calmarsi</p>
   <div class="pill" id="c1" style="left:72px;top:330px;background:var(--teal-soft);color:var(--teal-text)">respiro lento</div>
   <div class="pill" id="c2" style="left:370px;top:330px;background:var(--peri-soft);color:var(--peri)">muscoli rilassati</div>
-  <div class="pill" id="c3" style="left:72px;top:430px;background:var(--peri-soft);color:var(--peri)">meditazione</div>
-  <div class="pill" id="c4" style="left:340px;top:430px;background:var(--teal-soft);color:var(--teal-text)">yoga</div>
   <svg width="1080" height="1920">
-    <g id="steam2" fill="#E4DED7"></g>
-    <rect x="200" y="1000" width="440" height="24" rx="12" fill="#1E2B5C"/>
-    <g id="cfl"></g>
-    <path d="M230 760 L610 760 L592 950 C590 968 576 978 556 978 L284 978 C264 978 250 968 248 950 Z" fill="#4A5BE8"/>
-    <path d="M222 760 C 260 715 580 715 618 760 Z" fill="#7C89F0"/><rect x="398" y="698" width="44" height="26" rx="11" fill="#1E2B5C"/>
-    <g transform="translate(420 1100)"><circle r="56" fill="#F3EEE8" stroke="#1E2B5C" stroke-width="8"/><g id="knob"><rect x="-10" y="-46" width="20" height="60" rx="10" fill="#1E2B5C"/></g></g>
+    <g id="med" transform="translate(270 980) scale(1.15)">
+      <rect x="-170" y="0" width="340" height="22" rx="11" fill="#A8E6DD"/>
+      <g id="mring" fill="none" stroke="#1E9E9E" stroke-width="4"><circle cx="0" cy="-262" r="60"/><circle cx="0" cy="-262" r="60"/></g>
+      <line x1="-130" y1="-14" x2="40" y2="-36" stroke="#3A49C8" stroke-width="54" stroke-linecap="round"/>
+      <line x1="130" y1="-14" x2="-40" y2="-36" stroke="#4A5BE8" stroke-width="54" stroke-linecap="round"/>
+      <g id="mtor"><path d="M-62 -50 L-56 -196 Q0 -222 56 -196 L62 -50 Q0 -30 -62 -50Z" fill="#1E9E9E"/>
+      <path d="M-52 -192 Q-100 -120 -112 -40 M52 -192 Q100 -120 112 -40" stroke="#1E9E9E" stroke-width="34" fill="none" stroke-linecap="round"/>
+      <circle cx="-114" cy="-36" r="17" fill="#E7B597"/><circle cx="114" cy="-36" r="17" fill="#E7B597"/>
+      <rect x="-14" y="-232" width="28" height="30" rx="8" fill="#E7B597"/>
+      <circle cx="0" cy="-262" r="44" fill="#E7B597"/><path d="M-46 -266 C-46 -318 46 -318 46 -266 C30 -290 -30 -290 -46 -266Z" fill="#1E2B5C"/>
+      <path d="M-20 -258 Q-12 -252 -4 -258 M4 -258 Q12 -252 20 -258" stroke="#1E2B5C" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+    </g>
+    <g id="yoga" transform="translate(810 1000) scale(.95)">
+      <rect x="-150" y="0" width="300" height="22" rx="11" fill="#FBE3D8"/>
+      <g id="ybody">
+      <line x1="0" y1="-8" x2="0" y2="-236" stroke="#3A49C8" stroke-width="42" stroke-linecap="round"/>
+      <path d="M8 -232 L112 -160 L16 -128" stroke="#4A5BE8" stroke-width="40" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-56 -238 L-50 -396 Q0 -418 50 -396 L56 -238 Q0 -222 -56 -238Z" fill="#F09B7C"/>
+      <path d="M-44 -390 Q-86 -470 -10 -566 M44 -390 Q86 -470 10 -566" stroke="#F09B7C" stroke-width="30" fill="none" stroke-linecap="round"/>
+      <circle cx="0" cy="-572" r="18" fill="#E7B597"/>
+      <rect x="-13" y="-428" width="26" height="28" rx="8" fill="#E7B597"/>
+      <circle cx="0" cy="-458" r="42" fill="#E7B597"/><path d="M-44 -462 C-44 -512 44 -512 44 -462 C28 -486 -28 -486 -44 -462Z" fill="#1E2B5C"/>
+      <path d="M-19 -455 Q-11 -449 -3 -455 M3 -455 Q11 -449 19 -455" stroke="#1E2B5C" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+    </g>
     <g id="th2"></g>
   </svg>
-  <div class="lab" id="lr2" style="left:860px;top:520px;color:var(--coral-text)">rabbia</div>
+  <div class="lab" id="lm" style="left:270px;top:1040px;color:var(--teal-text)">meditazione</div>
+  <div class="lab" id="ly" style="left:810px;top:1040px;color:var(--coral-text)">yoga</div>
+  <div class="lab" id="lr2" style="left:540px;top:520px;color:var(--coral-text)">rabbia</div>
 </section>
 
 <!-- 5 quanto: three pairs -->
@@ -121,50 +139,37 @@ svg{position:absolute;left:0;top:0;overflow:visible}
   <div class="lab" id="lb" style="left:800px;top:1090px;color:var(--teal-text)">giochi con la palla</div>
 </section>
 
-<!-- 8 opinione: same screen as the other Reels -->
-<section class="sc" id="opinione" style="background:var(--peri-soft)">
-  <div class="brand"><img src="weself-mark.png"><span><span class="we">We</span><span class="self">Self</span></span></div>
-  <div class="h" id="oph" style="top:330px;font-size:64px">Il mio punto di vista</div>
-  <div class="h" id="opn" style="top:420px;font-size:34px;font-weight:600;color:var(--muted)">Il fondatore di WeSelf · un'opinione personale, non un risultato dello studio.</div>
-  <svg style="position:absolute;left:140px;top:540px" width="800" height="600" viewBox="0 0 800 600">
-    <circle id="q1" cx="400" cy="300" r="120" fill="none" stroke="#4A5BE8" stroke-width="4"/><circle id="q2" cx="400" cy="300" r="120" fill="none" stroke="#1E9E9E" stroke-width="4"/><circle id="q3" cx="400" cy="300" r="120" fill="none" stroke="#4A5BE8" stroke-width="4"/>
-    <circle cx="400" cy="300" r="58" fill="#4A5BE8"/>
-  </svg>
-  <div class="lab" id="opl" style="left:540px;top:1150px;color:var(--peri)">tre respiri lenti, sempre gli stessi</div>
-</section>
-
 <!-- 9 fine: breathing circle, then text and button -->
 <section class="sc cta" id="fine">
   <svg width="1080" height="1920"><circle id="br" cx="540" cy="430" r="90" fill="#DDE0FB" opacity=".9"/><g id="brg"><text id="bri" x="540" y="444" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="40" fill="#1E2B5C">inspira</text><text id="bre" x="540" y="444" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="40" fill="#1E2B5C">espira</text></g></svg>
-  <div class="h" id="ctat" style="top:620px;font-size:62px">Prova adesso: inspira lentamente, poi espira <span class="ctahl">ancora più lentamente</span>. Tre volte.</div>
-  <div class="h" id="ctaw" style="top:930px;font-size:40px;font-weight:600;line-height:1.35;opacity:.95">Su WeSelf trovi piccoli gesti in agenda, persone con il tuo stesso obiettivo e, se serve, uno specialista.</div>
-  <div id="ctab" style="position:absolute;left:72px;top:1160px"><span class="btn">Scopri WeSelf · link in bio</span></div>
+  <div class="h" id="ctat" style="top:700px;font-size:66px">Su WeSelf puoi trovare strumenti che aiutano a gestire la rabbia.</div>
+  <div id="ctab" style="position:absolute;left:72px;top:1060px"><span class="btn">Scopri WeSelf · link in bio</span></div>
 </section>
 
 <script>
 const $=id=>document.getElementById(id);
 const cl=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-cl(x),3), back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 function pop(el,u,s){const k=back((u-s)/.45);el.style.opacity=eo((u-s)/.3);el.style.transform=(el.classList.contains('lab')?'translateX(-50%) ':'')+`scale(${0.85+0.15*k})`}
-const T={"hook": 0.0, "ricerca": 9.5, "sfogo": 21.0, "calma": 30.1, "quanto": 38.8, "perche": 48.7, "sport": 59.8, "opinione": 73.3, "fine": 86.0}, END=102.7;
-const CAPS=[[0.35, 9.15, "Quando la rabbia sale, c'è chi prende a pugni un cuscino o va a correre per sfogarsi. Ma funziona davvero?"], [9.85, 17.21, "Una ricerca del 2024 ha messo insieme 154 lavori, con più di 10.000 persone, e ha confrontato due strade:"], [17.21, 20.65, "alzare l'energia per sfogarsi, oppure abbassarla."], [21.35, 29.75, "Colpire un sacco, urlare o correre, in media, non ha ridotto la rabbia. La corsa, anzi, l'ha fatta salire."], [30.45, 33.69, "Invece respirare lentamente, rilassare i muscoli,"], [33.69, 38.45, "la meditazione e lo yoga hanno ridotto sia la rabbia sia l'aggressività."], [39.15, 39.84, "In media,"], [39.84, 48.35, "chi ha svolto un'attività rilassante è risultato più calmo il doppio delle volte rispetto a chi non l'ha fatto."], [49.05, 55.62, "Secondo gli autori, la rabbia è fatta anche di corpo: battito, muscoli tesi, respiro corto."], [55.62, 59.45, "Sfogarsi non abbassa la fiamma. Calmare il corpo, sì."], [60.15, 67.88, "E lo sport? Fa bene alla salute, ma per la rabbia non è risultato efficace. Con un'eccezione:"], [67.88, 72.95, "i giochi con la palla, forse perché si gioca e ci si diverte."], [73.65, 80.98, "Secondo me il trucco è avere il gesto pronto prima che serva: tre respiri lenti, sempre gli stessi."], [80.98, 85.65, "Quando arriva la rabbia, non c'è tempo per inventarsi qualcosa."], [86.35, 91.71, "Prova adesso: inspira lentamente, poi espira ancora più lentamente. Tre volte."], [91.71, 94.93, "Su WeSelf trovi strumenti che possono aiutarti:"], [94.93, 102.35, "piccoli gesti in agenda, persone con il tuo stesso obiettivo e, se serve, uno specialista. Il link è in bio."]];
+const T={"hook": 0.0, "ricerca": 9.5, "sfogo": 21.0, "calma": 30.1, "quanto": 38.8, "perche": 48.7, "sport": 59.8, "fine": 76.1}, END=84.0;
+const CAPS=[[0.35, 9.15, "Quando la rabbia sale, c'è chi prende a pugni un cuscino o va a correre per sfogarsi. Ma funziona davvero?"], [9.85, 17.21, "Una ricerca del 2024 ha messo insieme 154 lavori, con più di 10.000 persone, e ha confrontato due strade:"], [17.21, 20.65, "alzare l'energia per sfogarsi, oppure abbassarla."], [21.35, 29.75, "Colpire un sacco, urlare o correre, in media, non ha ridotto la rabbia. La corsa, anzi, l'ha fatta salire."], [30.45, 33.69, "Invece respirare lentamente, rilassare i muscoli,"], [33.69, 38.45, "la meditazione e lo yoga hanno ridotto sia la rabbia sia l'aggressività."], [39.15, 39.84, "In media,"], [39.84, 48.35, "chi ha svolto un'attività rilassante è risultata più calma il doppio delle volte rispetto a chi non l'ha fatto."], [49.05, 55.62, "Secondo gli autori, la rabbia è fatta anche di corpo: battito, muscoli tesi, respiro corto."], [55.62, 59.45, "Sfogarsi non abbassa la fiamma. Calmare il corpo, sì."], [60.15, 67.99, "E lo sport? Fa bene alla salute, ma per la rabbia non è risultato efficace. Con un'eccezione:"], [67.99, 75.75, "i giochi con la palla, forse perché si gioca e ci si diverte e ci si connette con gli altri."], [76.45, 83.65, "Su WeSelf puoi trovare strumenti che aiutano a gestire la rabbia. Il link è in bio."]];
 const FL='<path d="M0 -60 C 30 -20 48 10 32 40 C 22 62 -22 62 -32 40 C -48 10 -30 -20 0 -60Z" fill="#F09B7C"/><path d="M0 -20 C 14 0 22 18 14 34 C 8 44 -8 44 -14 34 C -22 18 -14 0 0 -20Z" fill="#FFD23F"/>';
 $('rlf').innerHTML=`<g transform="translate(-20 0) scale(1.3)">${FL}</g>`;
 function flames(id,x0,n,gap,y){let s='';for(let i=0;i<n;i++)s+=`<g transform="translate(${x0+i*gap} ${y})"><g class="f">${FL}</g></g>`;$(id).innerHTML=s;return [...$(id).querySelectorAll('.f')]}
-const HF=flames('hfl',400,5,70,1090), CF=flames('cfl',300,5,60,980), PF=flames('pfl',400,5,70,1090);
+const HF=flames('hfl',400,5,70,1090), PF=flames('pfl',400,5,70,1090);
 function setFl(arr,k,t){arr.forEach((f,i)=>{const w=1+0.12*Math.sin(t*9+i*1.7);f.setAttribute('transform',`scale(${0.9*w*k+0.1*k} ${(0.75+0.35*w)*k}) translate(0 ${-30})`)})}
 function steam(id,n,x0,gap){let s='';for(let i=0;i<n;i++)s+=`<circle cx="${x0+i*gap}" cy="0" r="30"/>`;$(id).innerHTML=s;return [...$(id).children]}
-const ST=steam('steam',4,420,80), ST2=steam('steam2',3,340,80);
+const ST=steam('steam',4,420,80);
 function setSteam(arr,t,yb,k){arr.forEach((c,i)=>{const ph=((t*0.45+i*0.27)%1);c.setAttribute('cy',yb-ph*300);c.setAttribute('cx',+c.getAttribute('cx')+Math.sin(t*3+i)*0.6);c.setAttribute('r',26+ph*40);c.setAttribute('opacity',(1-ph)*0.9*k)})}
 // thermometer: returns fill element; tube top y0, height h, bulb below
 function thermo(g,x,y0,h,w,col){const r=w*0.9;$(g).innerHTML+=`<rect x="${x-w/2}" y="${y0}" width="${w}" height="${h}" rx="${w/2}" fill="#fff" stroke="#1E2B5C" stroke-width="6"/><circle cx="${x}" cy="${y0+h+r*0.7}" r="${r}" fill="${col}" stroke="#1E2B5C" stroke-width="6"/><rect class="tf" x="${x-w/2+10}" y="${y0}" width="${w-20}" height="0" rx="${(w-20)/2}" fill="${col}"/><circle cx="${x}" cy="${y0+h+r*0.7}" r="${r-3}" fill="${col}"/>`;const f=[...$(g).querySelectorAll('.tf')].pop();return v=>{const H=(h-10)*cl(v);f.setAttribute('y',y0+h-H+4);f.setAttribute('height',H+r*0.4)}}
-const TH1=thermo('th1',840,400,600,70,'#F09B7C'), TH2=thermo('th2',860,600,380,60,'#F09B7C');
+const TH1=thermo('th1',840,400,600,70,'#F09B7C'), TH2=thermo('th2',540,580,330,54,'#F09B7C');
 const SHOE='<path d="M-150 40 L-150 -30 C-150 -70 -110 -80 -80 -66 L-30 -44 C0 -32 40 0 95 10 C145 20 165 34 165 62 L165 70 L-150 70Z" fill="#F09B7C"/><rect x="-158" y="62" width="330" height="30" rx="15" fill="#fff" stroke="#1E2B5C" stroke-width="6"/><path d="M-70 -50 L-40 -20 M-45 -38 L-15 -8 M-20 -25 L10 5" stroke="#fff" stroke-width="8" stroke-linecap="round"/>';
 $('shoe1').innerHTML=SHOE;$('shoe2').innerHTML=SHOE;
 // three pairs: teal (calming) vs grey (no activity); calm wins 2 of 3
 const PR=[[0.30,0.72,0],[0.38,0.66,0],[0.62,0.44,1]];const PTH=[];
 PR.forEach((p,i)=>{const cx=220+i*320;const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.id='pr'+i;$('pairs').appendChild(g);PTH.push([thermo('pr'+i,cx-55,520,340,48,'#1E9E9E'),thermo('pr'+i,cx+55,520,340,48,'#B9B3C9')]);const ck=p[2]?cx+55:cx-55;g.innerHTML+=`<path class="ck" d="M${ck-26} 980 L${ck-6} 1002 L${ck+30} 958" stroke="${p[2]?'#8A84A0':'#0F6F6F'}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>`});
-const ORDER=['hook','ricerca','sfogo','calma','quanto','perche','sport','opinione','fine'];
-const NOSRC=['hook','opinione','fine'];
+const ORDER=['hook','ricerca','sfogo','calma','quanto','perche','sport','fine'];
+const NOSRC=['hook','fine'];
 window.render=function(t){
   ORDER.forEach((id,i)=>{const a=T[id],b=i<ORDER.length-1?T[ORDER[i+1]]:END+1;const vis=t>=a-0.3&&t<b+0.35;$(id).style.opacity=vis?(a===0?1:cl((t-(a-0.3))/0.35)):0;$(id).style.zIndex=i+1});
   const cur=ORDER.filter(id=>t>=T[id]).pop();
@@ -180,8 +185,11 @@ window.render=function(t){
   // 3 sfogo: the bag swings, anger stays high, then rises with running
   u=t-T.sfogo;{const sw=Math.sin(u*3.2)*14*eo(u/0.6);$('bag').setAttribute('transform',`rotate(${sw} 330 340)`);const hit=Math.sin(u*3.2);$('pow').setAttribute('opacity',u<5.2&&hit<-0.85?1:0);
     const lv=0.74+0.03*Math.sin(u*5)+0.18*eo((u-5.6)/1.4);TH1(lv*eo(u/0.8));$('shoe1').setAttribute('opacity',eo((u-5.3)/.4));$('up1').setAttribute('opacity',eo((u-5.8)/.4)*(0.6+0.4*Math.sin(u*6)));pop($('lr1'),u,0.3)}
-  // 4 calma: knob turns, flames lower, steam fades, anger drops
-  u=t-T.calma;{['c1','c2','c3','c4'].forEach((id,i)=>pop($(id),u,0.8+i*0.7));const k=eo((u-1.2)/3.5);$('knob').setAttribute('transform',`rotate(${-k*100})`);setFl(CF,1-0.75*k,t);setSteam(ST2,t,700,1-k);TH2(0.8-0.5*k);pop($('lr2'),u,0.3)}
+  // 4 calma: the meditating person breathes, the yoga person sways gently, anger drops
+  u=t-T.calma;{pop($('c1'),u,0.8);pop($('c2'),u,1.5);[['med',270,980,1.15,3.0],['yoga',810,1000,.95,4.2]].forEach(([id,x,y,sc,s0])=>{const k=back((u-s0+1.6)/.6);$(id).setAttribute('opacity',eo((u-s0+1.6)/.4));$(id).setAttribute('transform',`translate(${x} ${y}) scale(${sc*(0.85+0.15*k)})`)});
+    const br=(1-Math.cos(u*2*Math.PI/5))/2;$('mtor').setAttribute('transform',`translate(0 ${-6*br})`);[...$('mring').children].forEach((c,j)=>{const ph=((u/4+j*0.5)%1);c.setAttribute('r',60+110*ph);c.setAttribute('opacity',(1-ph)*0.7*eo((u-1.4)/.5))});
+    $('ybody').setAttribute('transform',`rotate(${Math.sin(u*1.1)*2.2} 0 0)`);pop($('lm'),u,1.8);pop($('ly'),u,3.0);
+    TH2(0.82-0.55*eo((u-2)/4.5));pop($('lr2'),u,0.3)}
   // 5 quanto: pairs fill, checks appear, then the headline
   u=t-T.quanto;{pop($('g1'),u,0.2);pop($('g2'),u,0.5);PR.forEach((p,i)=>{const k=eo((u-1.0-i*0.5)/1.2);PTH[i][0](p[0]*k);PTH[i][1](p[1]*k)});[...document.querySelectorAll('.ck')].forEach((c,i)=>c.setAttribute('opacity',eo((u-3.4-i*0.6)/.3)));pop($('qd'),u,5.4)}
   // 6 perche: heart slows, coil relaxes, breath lengthens, then the flame lowers
@@ -192,12 +200,10 @@ window.render=function(t){
   // 7 sport: the shoe gets a question mark, then the ball bounces
   u=t-T.sport;{$('shoe2').setAttribute('opacity',eo((u-0.3)/.4));$('qm').setAttribute('opacity',eo((u-2.8)/.4));$('qm').setAttribute('transform',`rotate(${Math.sin(u*3)*8} 290 600)`);pop($('ls'),u,0.6);
     const bs=6.4;const b=Math.abs(Math.sin((u-bs)*3.4));const y=930-260*b;$('ball').setAttribute('transform',`translate(800 ${y}) rotate(${Math.sin((u-bs)*3.4)*12}) scale(${1+(b<0.15?0.08:0)} ${1-(b<0.15?0.08:0)})`);$('ball').setAttribute('opacity',eo((u-bs)/.3));$('bsh').setAttribute('opacity',eo((u-bs)/.3)*(0.5+0.5*(1-b)));pop($('lb'),u,bs+0.4)}
-  // 8 opinione
-  u=t-T.opinione;{pop($('oph'),u,0.3);pop($('opn'),u,0.9);pop($('opl'),u,4.5);['q1','q2','q3'].forEach((id,j)=>{const ph=((u+j*1.4)%4.2)/4.2;$(id).setAttribute('r',120+170*ph);$(id).setAttribute('opacity',u>0?(1-ph)*0.8:0)})}
   // 9 fine: breathing circle, sine-smooth (in 4 s, out 6 s); words cross-fade and breathe with the circle
   u=t-T.fine;{const c=((u%10)+10)%10;const k=c<4?(1-Math.cos(Math.PI*c/4))/2:(1+Math.cos(Math.PI*(c-4)/6))/2;const a=eo(u/.8);$('br').setAttribute('r',85+75*k);$('br').setAttribute('opacity',0.9*a);
     const ins=c<4?cl(Math.min(u<4?1:c/0.6,(4-c)/0.6)):0,esp=c>=4?cl(Math.min((c-4)/0.6,(10-c)/0.8)):0;const sm=x=>x*x*(3-2*x);$('bri').setAttribute('opacity',a*sm(ins));$('bre').setAttribute('opacity',a*sm(esp));$('brg').setAttribute('transform',`translate(540 432) scale(${0.9+0.25*k}) translate(-540 -432)`);
-    pop($('ctat'),u,0.4);pop($('ctaw'),u,8.5);pop($('ctab'),u,13)}
+    pop($('ctat'),u,0.4);pop($('ctab'),u,3.2)}
 };
 render(0);
 </script></body></html>

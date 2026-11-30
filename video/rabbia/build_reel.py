@@ -15,11 +15,10 @@ SCENES = [
     ("ricerca", "Una ricerca del 2024 ha messo insieme 154 lavori, con più di 10.000 persone, e ha confrontato due strade: alzare l'energia per sfogarsi, oppure abbassarla."),
     ("sfogo", "Colpire un sacco, urlare o correre, in media, non ha ridotto la rabbia. La corsa, anzi, l'ha fatta salire."),
     ("calma", "Invece respirare lentamente, rilassare i muscoli, la meditazione e lo yoga hanno ridotto sia la rabbia sia l'aggressività."),
-    ("quanto", "In media, chi ha svolto un'attività rilassante è risultato più calmo il doppio delle volte rispetto a chi non l'ha fatto."),
+    ("quanto", "In media, chi ha svolto un'attività rilassante è risultata più calma il doppio delle volte rispetto a chi non l'ha fatto."),
     ("perche", "Secondo gli autori, la rabbia è fatta anche di corpo: battito, muscoli tesi, respiro corto. Sfogarsi non abbassa la fiamma. Calmare il corpo, sì."),
-    ("sport", "E lo sport? Fa bene alla salute, ma per la rabbia non è risultato efficace. Con un'eccezione: i giochi con la palla, forse perché si gioca e ci si diverte."),
-    ("opinione", "Secondo me il trucco è avere il gesto pronto prima che serva: tre respiri lenti, sempre gli stessi. Quando arriva la rabbia, non c'è tempo per inventarsi qualcosa."),
-    ("fine", "Prova adesso: inspira lentamente, poi espira ancora più lentamente. Tre volte. Su WeSelf trovi strumenti che possono aiutarti: piccoli gesti in agenda, persone con il tuo stesso obiettivo e, se serve, uno specialista. Il link è in bio."),
+    ("sport", "E lo sport? Fa bene alla salute, ma per la rabbia non è risultato efficace. Con un'eccezione: i giochi con la palla, forse perché si gioca e ci si diverte e ci si connette con gli altri."),
+    ("fine", "Su WeSelf puoi trovare strumenti che aiutano a gestire la rabbia. Il link è in bio."),
 ]
 WPS = 2.5  # calm conversational pace (words per second)
 
